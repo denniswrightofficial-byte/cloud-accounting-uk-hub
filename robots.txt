@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cloud-accounting-uk-hub.netlify.app/sitemap.xml
